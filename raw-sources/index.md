@@ -296,6 +296,10 @@ copied into a dated bucket file.
 | mistral-ai | docs | https://mistral.ai/ | provider, eu, privacy, open-source |
 | kimi-k2-6 | article | https://www.kimi.com/ai-models/kimi-k2-6 | model, open-weight, kimi |
 | aki-io-models | docs | https://aki.io/docs/llm-chat/available-llm-models/ | provider, eu, germany, berlin, models |
+| aki-io-pricing | docs | https://aki.io/models/ | provider, eu, germany, berlin, pricing |
+| aki-io-openai-compat | docs | https://aki.io/docs/compatibility/openai-api-compatibility/ | provider, eu, germany, berlin, api |
+| aki-io-dpa | docs | https://aki.io/data-processing-agreement/ | provider, eu, germany, dpa |
+| aki-io-imprint | docs | https://aki.io/imprint/ | provider, eu, germany, seat |
 | polarise-baremetal | docs | https://polarise.eu/baremetal | provider, eu, germany, berlin, gpu, bare-metal |
 | basebox-llm-recommendations | docs | https://docs.basebox.ai/on-premise/llm-recommendations/ | provider, eu, germany, berlin, gpu, self-hosted |
 | nervur-architecture | docs | https://nervur.com/concepts/architecture/ | provider, eu, germany, berlin, self-hosted |
@@ -553,6 +557,10 @@ copied into a dated bucket file.
 | kontinent-about | docs | https://kontinent.ai/en/about | provider, eu, germany, seat |
 | kontinent-trust | docs | https://kontinent.ai/en/trust | provider, eu, germany, privacy |
 | kontinent-pricing | docs | https://app.kontinent.ai/pricing | provider, eu, germany, pricing |
+| kontinent-docs-quickstart | docs | https://docs.kontinent.ai/quickstart | provider, eu, germany, api |
+| kontinent-docs-models | docs | https://docs.kontinent.ai/models-and-routing/models | provider, eu, germany, models |
+| kontinent-imprint | docs | https://kontinent.ai/en/imprint | provider, eu, germany, seat |
+| kontinent-ranking | docs | https://app.kontinent.ai/trust/ranking | provider, eu, germany, compliance |
 | inference-eu-home | docs | https://inference.eu/ | provider, eu, privacy, kimi |
 | inference-eu-models | docs | https://inference.eu/models/ | provider, eu, models |
 | inference-eu-api | docs | https://inference.eu/api/ | provider, eu, api, privacy |

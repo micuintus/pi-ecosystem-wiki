@@ -2,6 +2,30 @@
 
 Append-only. Newest at top.
 
+## [2026-12-08] feat | EU providers: Kontinent promoted, AKI.IO ranked native
+
+`ecosystem/eu-inference-providers.md`: **Kontinent** promoted on its own
+docs (gateway, Trust Center, quickstart, models and sovereignty, pricing,
+imprint). Gateway mechanics now cited inline: cascade routing from the
+cheapest tier upward with same-level failover, provider-namespaced IDs
+(e.g. `mistral/mistral-medium-3.5`) via `GET /v1/models` with `zdr` and
+`no_training` flags, 170 plus models across 14 providers, euro billing end
+to end, Art. 28 DPA with TOM annex in the contract, Berlin seat
+(Charlottenburg HRB 263941 B) with EU-region-only serving. New ranks:
+privacy 7 of 11, hosting 9 of 14; recommendation row moved to second
+slot. **AKI.IO** promoted from candidate mention to a full native row,
+verified against aki.io (homepage, models and pricing, OpenAI compat,
+DPA, terms, imprint): AKI.IO GmbH Berlin (Charlottenburg HRB 281336 B),
+TL5 German data centres and TL4 EU/EEA routes with zero retention, no
+training, and an Art. 28 DPA, per-key minimum Trust Level enforcement
+with no silent fallback, Sec. 203 StGB addendum; OpenAI
+(`https://aki.io/openai/v1`) plus Anthropic (`https://aki.io/anthropic/v1`)
+formats, `aki-` keys, euro prepaid credit. New ranks: privacy 3 of 11
+(TL4/TL5, lower tiers global), hosting 7 of 14. Removed AKI.IO from the
+candidate list, added a price paragraph (DeepSeek, GLM, Qwen, Mistral,
+Kolibri euro figures) and setup notes for both. Registered 11 sources.
+Source graph and link checks pass.
+
 ## [2026-12-08] restructure | EU providers page: native vs routers, no Berlin-first
 
 Restructured `ecosystem/eu-inference-providers.md` into two labeled
