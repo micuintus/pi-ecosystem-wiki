@@ -269,12 +269,7 @@ provider unless the router re-hosts the weights.
    default; only billing and operation metadata is kept. Input data is
    never used to train models. The DPA is integral to the agreement
    with a public sub-processor list and an objection right.
-3. **Nebius Token Factory** ([nebius-token-factory]). Never trains,
-   but zero retention is opt-in at account level. Default retention
-   applies (speculative decoding storage). Public endpoints are global
-   with no region guarantee; fixed EU region needs Dedicated. US, IL,
-   and RS subprocessors under SCC plus DPF.
-4. **LowRouter** ([lowrouter-site]). Prompts are not stored, only
+3. **LowRouter** ([lowrouter-site]). Prompts are not stored, only
    per-request metadata kept 90 days; the DPA is still a draft, so
    request it before signing.
 
@@ -292,8 +287,7 @@ contractual terms), strongest first.
 3. **LowRouter, France** ([lowrouter-site]). French router;
    EU-sovereign routes ranked first, pass-through EUR pricing plus
    top-up fee.
-4. **Nebius, Amsterdam** ([nebius-token-factory]). Public endpoints
-   carry no region guarantee; fixed EU region needs Dedicated.
+4. **Nebius, Amsterdam** ([nebius-token-factory]). Amsterdam seat, EU data centers; Dedicated EU capacity available. Ranked low: public endpoints carry no region guarantee, zero retention is opt-in, default retention applies.
 
 ## Recommendation for Pi coding
 
