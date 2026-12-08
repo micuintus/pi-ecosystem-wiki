@@ -20,6 +20,9 @@ sources:
   - munito-gdpr-residency
   - munito-pricing
   - nebius-token-factory
+  - nebius-legal-quick-guide
+  - nebius-token-factory-terms
+  - nebius-group-aoa
   - tensorx-home
   - tensorx-trust
   - llmbase-eyloo
@@ -157,8 +160,9 @@ Strongest documented retention and training terms first.
 9. [Powerspring](#powerspring), [LLMBase](#llmbase): Powerspring's
    zero retention holds on most requests rather than all. LLMBase
    publishes no retention statement.
-10. [Nebius](#nebius-token-factory): zero retention is opt-in, default
-    retention applies.
+10. [Nebius](#nebius-token-factory): zero retention is one switch in
+    the account settings, but off by default; without it inputs and
+    outputs are stored for speculative decoding.
 
 ### EU hosting ranking (native)
 
@@ -183,8 +187,9 @@ terms first.
     model makers' own infrastructure.
 12. [Powerspring](#powerspring), Barcelona: API in Germany, inference
     on EU servers with no city or country named.
-13. [Nebius](#nebius-token-factory), Amsterdam: public endpoints carry
-    no region guarantee.
+13. [Nebius](#nebius-token-factory), Amsterdam: public endpoints run
+    in a "Global" region that can change without notice; only Dedicated
+    endpoints are bound to the region chosen.
 
 ## Group B: routers and gateways
 
@@ -281,8 +286,7 @@ EUR/month Pro plan, or pay as you go, net EUR for business customers
 minimum ([t-systems-docs]). AKI.IO sells euro prepaid credit that never
 expires, with no subscription ([aki-io], [aki-io-berlin]). Powerspring
 sells euro credits from 10 EUR, no subscription ([powerspring-home]).
-LLMBase starts at USD 0.18 per 1M input, prepaid from USD 5, with no
-per-coding-model price list. Kontinent bills in euros per 1M tokens
+Kontinent bills in euros per 1M tokens
 end to end ([kontinent-pricing]). EUrouter's Free, Plus, and Pro plans
 add 15, 9, and 3 percent over provider list prices ([eurouter-pricing]).
 LowRouter passes provider list prices through in EUR plus a 6.5
@@ -471,13 +475,20 @@ provider documents them.
 
 ### Nebius Token Factory
 
-- Operator: Amsterdam ([nebius-token-factory]).
-- Data centers: EU data centers. Public endpoints carry no region
-  guarantee; Dedicated EU capacity is available
-  ([nebius-token-factory]).
-- Privacy: zero retention is opt-in at account level. Default
-  retention applies otherwise. Sensitive use needs Dedicated EU plus
-  account-level zero retention ([nebius-token-factory]).
+- Operator: Nebius Group N.V., registered seat Amsterdam
+  ([nebius-group-aoa]); Token Factory contracts run with Nebius B.V.
+- Data centers: public endpoints show region "Global" and can move
+  without notice. Dedicated endpoints stay in the region chosen, as a
+  DPA commitment. Inputs and outputs kept for speculative decoding are
+  stored in Finland ([nebius-legal-quick-guide]).
+- Privacy: Zero Data Retention is an organization-level switch on the
+  account profile page, off by default. With it on, inputs and outputs
+  are not stored after the request. With it off, they are kept for
+  speculative decoding ([nebius-legal-quick-guide]). The supplemental
+  terms also allow training the small draft models used for
+  speculative decoding on that data, until you opt out
+  ([nebius-token-factory-terms]). Transfers outside the EU rely on SCCs
+  and the EU-US Data Privacy Framework ([nebius-legal-quick-guide]).
 - Models: open weights from its catalog ([nebius-token-factory]).
 - Pi setup: OpenAI-compatible, `baseUrl` and model IDs from its
   catalog ([nebius-token-factory]).

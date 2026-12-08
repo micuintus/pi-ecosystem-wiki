@@ -1435,3 +1435,7 @@ fuzz, verified registering in a fresh session here); installed as
 `npm:pi-figma-kit`. `pi-mono-figma` repo is gone, marked superseded.
 Registered five sources, linked from `index.md` under Integrations.
 
+
+## [2026-12-08] verify | Nebius retention and seat
+
+Nebius row rewritten from its legal quick guide, Token Factory terms and articles of association: zero retention is an org-level switch, off by default; speculative-decoding data stored in Finland; draft-model training allowed until opt-out. Unsourced LLMBase price removed.

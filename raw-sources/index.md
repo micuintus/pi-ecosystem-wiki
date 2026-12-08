@@ -284,6 +284,9 @@ copied into a dated bucket file.
 | oh-my-pi-pr-310 | issue | https://github.com/can1357/oh-my-pi/pull/310 | provider, opencode, fork |
 | openclaw-pr-67556 | issue | https://github.com/openclaw/openclaw/pull/67556 | provider, nebius, fork |
 | nebius-token-factory | docs | https://nebius.com/services/studio-inference-service | provider, nebius, open-source |
+| nebius-legal-quick-guide | docs | https://docs.tokenfactory.nebius.com/legal/legal-quick-guide | provider, nebius, eu, privacy |
+| nebius-token-factory-terms | docs | https://docs.nebius.com/legal/token-factory | provider, nebius, privacy, terms |
+| nebius-group-aoa | docs | https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231xex1d1.htm | provider, nebius, legal |
 | eurouter-ai | docs | https://www.eurouter.ai/ | provider, eu, privacy, kimi |
 | llmbase-ai | docs | https://llmbase.ai/ | provider, eu, privacy, open-source |
 | tensorix-ai | docs | https://tensorix.ai/ | provider, eu, privacy |
