@@ -2,6 +2,28 @@
 
 Append-only. Newest at top.
 
+## [2026-12-08] restructure | EU providers page: native vs routers, no Berlin-first
+
+Restructured `ecosystem/eu-inference-providers.md` into two labeled
+groups: **Group A native EU providers** (IONOS, STACKIT, T-Systems,
+Scaleway, Mistral, OVHcloud, Melious, Munito, Kontinent, TensorX,
+inference.eu, plus Powerspring and LLMBase) and **Group B routers
+and gateways with EU endpoints** (EUrouter, Aurora, LowRouter,
+Nebius). Each crowd keeps its own privacy and hosting ranking;
+relative order within each ranking is unchanged from the verified
+page. Hosting is now ordered purely by verifiable EU posture (seat
+plus data centers plus terms): IONOS, STACKIT, TensorX own-GPU,
+Scaleway Paris, OVHcloud Roubaix, Melious Saarbruecken, LLMBase
+Montabaur, Mistral Paris, Munito EU host, T-Systems T Cloud,
+Kontinent Frankfurt/EU-DCs gateway with per-provider retention,
+Powerspring Barcelona, inference.eu seat unpublished. Router hosting:
+EUrouter Amsterdam EEA-only, Aurora Cracow plus FR, LowRouter French
+EU-sovereign-first, Nebius no region guarantee. Kontinent sits at
+native hosting 11 of 13 on its earned gateway posture, Berlin stated
+only as seat fact. Recommendation table gains a Group column; LowRouter
+joins the router privacy ranking (prompts not stored, metadata 90
+days, DPA draft). Added Contents TOC. Source graph and link checks pass.
+
 ## [2026-12-08] verify | EU providers page fully cited, Verda dropped, EUrouter added
 
 Verification pass over `ecosystem/eu-inference-providers.md`: every
