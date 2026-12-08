@@ -3,6 +3,7 @@ title: Pi Provider Extensions
 type: ecosystem
 updated: 2026-12-08
 sources:
+  - lowrouter-pi-package
   - pi-models-docs
   - pi-coding-agent-changelog
   - pi-models-configuration
@@ -190,9 +191,10 @@ utilities** (rotation, quota bypass) that the core does not provide.
   200 req/hr per IP, and an auto-router that survives model rotation.
 - **Prefer a simple static mapping?** `awtotty/pi-opencode` is a minimal
   git-installable alternative, though it lags behind built-in support.
-- **No Pi-specific extensions exist for most EU providers** (STACKIT,
-  Scaleway, LLMbase, Tensorix, Juice Factory, Infomaniak, AKI.IO, etc.),
-  though `pi-eurouter` covers EUrouter specifically. For others: use Pi's
+- **Pi-specific extensions exist only for two EU routers** (`pi-eurouter`
+  for EUrouter, `@lowrouter/pi-provider` for LowRouter). For STACKIT,
+  Scaleway, LLMbase, Tensorix, Juice Factory, Infomaniak, AKI.IO, and the
+  rest: use Pi's
   built-in generic OpenAI provider with a custom `baseUrl`, or install
   `balcsida/pi-provider-litellm` to discover models through a LiteLLM
   proxy. See
@@ -582,9 +584,10 @@ For a ranked comparison with privacy promises, hosting locations,
 prices, and Pi `models.json` setup notes, see
 [EU Inference Providers](eu-inference-providers.md).
 
-**No Pi-specific extensions exist for EU providers.** STACKIT, Scaleway,
-EUrouter, LLMbase, Tensorix, Juice Factory, Infomaniak, AKI.IO, Langdock
-all expose OpenAI-compatible APIs, so Pi's built-in generic OpenAI
+**Pi-specific extensions exist for two EU routers**: `pi-eurouter` for
+EUrouter and `@lowrouter/pi-provider` for LowRouter ([lowrouter-pi-package]).
+STACKIT, Scaleway, LLMbase, Tensorix, Juice Factory, Infomaniak, AKI.IO,
+Langdock all expose OpenAI-compatible APIs, so Pi's built-in generic OpenAI
 provider (`baseUrl` override) or `balcsida/pi-provider-litellm`
 (LiteLLM proxy) covers them.
 

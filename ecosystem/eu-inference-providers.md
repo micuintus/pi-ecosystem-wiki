@@ -4,7 +4,6 @@ type: ecosystem
 updated: 2026-12-08
 sources:
   - pi-models-docs
-  - pi-providers-docs
   - pi-models-configuration
   - scaleway-generative-apis
   - stackit-ai-model-serving
@@ -21,6 +20,14 @@ sources:
   - inference-eu-provider-directory
   - radius-model-catalog
   - opencode-go-models-dev
+  - aurora-inference-docs
+  - aurora-site
+  - aurora-pricing
+  - aurora-legal
+  - aurora-pi-guide
+  - lowrouter-site
+  - lowrouter-pi-package
+  - frontiere-eu-providers
 tags: [providers, eu, privacy, sovereignty, inference]
 ---
 
@@ -76,38 +83,44 @@ strongest first.
 1. **IONOS AI Model Hub** (shortlist only). Prompt and output never
    logged, never persisted, no training, no subprocessors, EU-only
    staff access, ISO 27001 plus BSI C5. DPA is part of the contract.
-2. **Munito** ([munito-data-privacy], [munito-gdpr-residency]). Zero
+2. **Aurora** ([aurora-site], [aurora-legal]). Prompts and outputs
+   are never stored, logged, or used for training. Infrastructure
+   runs only in the EU (Albi and Champs-sur-Marne in France, Cracow
+   in Poland) under French and Polish jurisdiction; the operator
+   (Aurora Infrastructure EU sp. z o.o., Poland, KRS 0001166368)
+   has no non-EU parent company.
+3. **Munito** ([munito-data-privacy], [munito-gdpr-residency]). Zero
    data retention by default: prompts and outputs are processed only
    to answer the request, then removed. No training, no sale. The DPA
    under Art. 28 GDPR forms part of the Terms of Service, no signature
    needed. Regions are separate hosts; only the EU host keeps traffic
    in the EU ([munito-regions]).
-3. **Scaleway Generative APIs** ([scaleway-generative-apis]).
+4. **Scaleway Generative APIs** ([scaleway-generative-apis]).
    Zero-retention policy, no training, no model-vendor access to
    prompts. Exception is the error case (HTTP 500, kept briefly for
    debugging).
-4. **inference.eu** (shortlist only). Contractual EU-only processing
+5. **inference.eu** (shortlist only). Contractual EU-only processing
    including failover, no training, one DPA for all models. SOC 2 and
    ISO in progress at shortlist time.
-5. **Melious** (shortlist only). No training as an admission
+6. **Melious** (shortlist only). No training as an admission
    condition, no content logging. Caveat: the DPA-backed retention
    guarantee holds only on Melious-owned hardware and its dedicated
    shares; partner-routed traffic may log per partner terms.
-6. **Mistral La Plateforme** ([mistral-ai]). Zero retention is
+7. **Mistral La Plateforme** ([mistral-ai]). Zero retention is
    available but gated: pay-as-you-go plans only, stateless API only,
    on application. Default retention otherwise. Training opt-out is
    available.
-7. **OVHcloud, STACKIT, T-Systems** (shortlist only, plus
+8. **OVHcloud, STACKIT, T-Systems** (shortlist only, plus
    [stackit-ai-model-serving]). No training per docs, EU hosting, but
    weaker explicit retention wording than ranks 1 to 3. For T-Systems
    this covers only the T-Cloud models; US frontier models are
    forwarded abroad under foreign terms.
-8. **Nebius Token Factory** ([nebius-token-factory]). Never trains,
+9. **Nebius Token Factory** ([nebius-token-factory]). Never trains,
    but zero retention is opt-in at account level. Default retention
    applies (speculative decoding storage). Public endpoints are global
    with no region guarantee; fixed EU region needs Dedicated. US, IL,
    and RS subprocessors under SCC plus DPF.
-9. **Powerspring, Verda, TensorX, Kontinent, LLMBase** (shortlist
+10. **Powerspring, Verda, TensorX, Kontinent, LLMBase** (shortlist
    only, plus [tensorix-ai], [llmbase-ai]). No training claimed;
    retention details incomplete or unverified at shortlist time.
 
@@ -129,15 +142,18 @@ Ordered by seat and data center footprint, Berlin first.
    Stockholm, plus own capacity.
 6. **LLMBase, Eyloo GmbH, Montabaur** ([llmbase-ai]). Data centers in
    DE, FR, FI, NL.
-7. **Scaleway and Munito, Paris; Mistral, Paris; OVHcloud, Roubaix**
+7. **Aurora, Cracow** ([aurora-legal]). Polish operator with
+   infrastructure in Cracow plus Albi and Champs-sur-Marne in
+   France; data stays in the region selected.
+8. **Scaleway and Munito, Paris; Mistral, Paris; OVHcloud, Roubaix**
    ([scaleway-generative-apis], [munito-regions], [mistral-ai]).
    Scaleway serves from Paris, Mistral defaults to EEA with optional
    EU regional endpoints, OVHcloud AI Endpoints serve from Gravelines,
    Munito splits EU and US traffic across separate regional hosts.
-8. **TensorX, Dublin; Nebius, Amsterdam; Verda, Helsinki**
+9. **TensorX, Dublin; Nebius, Amsterdam; Verda, Helsinki**
    ([tensorix-ai], [nebius-token-factory], shortlist only for Verda
    data centers in FI and IS).
-9. **Powerspring, Barcelona; inference.eu** (shortlist only). API and
+10. **Powerspring, Barcelona; inference.eu** (shortlist only). API and
    infrastructure in the EU, Spanish billing for Powerspring;
    EU contract with euro billing for inference.eu, seat unverified.
 
@@ -151,6 +167,8 @@ Ordered by seat and data center footprint, Berlin first.
 | Maximum sovereignty, narrow model choice | IONOS, STACKIT, T-Systems | DE seat and DE data centers, no training, OpenAI-compatible; Kimi, Muse, and Gemini missing |
 | Price to performance, France | Scaleway, OVHcloud, Mistral EU endpoint | Paris or Gravelines, zero retention (Scaleway) or retention on application (Mistral), OpenAI-compatible |
 | Berlin contract plus gateway | Kontinent (shortlist only) | Berlin seat, 170 plus models, one key, dedicated EU GPUs |
+| Verified never-store route with a Pi guide | Aurora ([aurora-pi-guide]) | Poland operator, FR plus PL regions, DeepSeek V4.1 Flash at 0.20/0.60 USD, OpenAI format only |
+| EU-sovereign default routing with a Pi package | LowRouter ([lowrouter-site]) | French router, EU-sovereign routes ranked first, pass-through EUR pricing plus top-up fee, `pi install npm:@lowrouter/pi-provider` |
 
 ## Coding-model prices per 1M tokens
 
@@ -171,6 +189,12 @@ STACKIT lists Llama 3.3 70B at 0.45/0.65 EUR among 0.02 to 1.50 EUR
 per 1M input across its catalog (shortlist only). OVHcloud lists
 Qwen3.6-35B and DeepSeek V4.1 Flash around 0.30 to 0.43 input
 depending on source (shortlist only, pricing per model unverified).
+Aurora lists DeepSeek V4.1 Flash at 0.20/0.60 USD, DeepSeek V4 Pro at
+1.00/2.00 USD, GLM 5.2 at 1.00/3.00 USD, and Kimi K3 at 2.85/14.25 USD
+(rates published September 2026, [aurora-pricing]). LowRouter passes through
+provider list prices in EUR plus a 6.5 percent plus 0.50 EUR top-up fee in the
+EU; its EU-sovereign GLM-5.3 Flash routes run 0.44 to 0.50 EUR per 1M output
+([lowrouter-site]).
 
 ## Provider setup notes
 
@@ -204,6 +228,21 @@ model ID from the provider catalog.
   [stackit-ai-model-serving], [nebius-token-factory]). Nebius public
   endpoints carry no region guarantee; sensitive use needs Dedicated
   EU plus account-level zero retention.
+- **Aurora.** Base URL `https://ai.aur.lu/v1` (already ends in `/v1`),
+  `"api": "openai-completions"`, model IDs exactly as the catalog returns
+  them including the author prefix (`deepseek/deepseek-v4-flash`)
+  ([aurora-pi-guide]). Aurora documents its own Pi guide with this
+  `models.json` shape plus `authHeader: true`. No Anthropic Messages
+  and no OpenAI Responses support, so Anthropic-format models are
+  unreachable here ([aurora-inference-docs]).
+- **LowRouter.** Base URL `https://api.lowrouter.ai/v1`,
+  `"api": "openai-completions"`, one key. Model strings are provider
+  namespaced (`z-ai/glm-5.3-flash`) or `auto/` prefixed for ranked
+  routing; the default ranking prefers EU-sovereign routes first
+  ([lowrouter-site]). A Pi provider package exists:
+  `pi install npm:@lowrouter/pi-provider` ([lowrouter-pi-package]).
+  Prompts are not stored, only per-request metadata kept 90 days; the
+  DPA is still a draft, so request it before signing.
 - **inference.eu, Melious, Powerspring, Verda, TensorX, Kontinent,
   LLMBase.** OpenAI-compatible (Melious and Verda also
   Anthropic-format) per the shortlist; confirm base URL, model
@@ -237,14 +276,21 @@ Both were checked for EU-relevant additions beyond the shortlist on
 Unverified at shortlist time: inference.eu seat, TensorX model and
 API list, Verda retention and training clause, OVHcloud explicit
 retention wording, IONOS and STACKIT DeepSeek, GLM, and Kimi coverage.
+Candidates not yet ranked, found in a December 2026 comparison
+([frontiere-eu-providers]) and not verified against their own docs
+here: Berget AI (Sweden), Regolo.ai (Italy), Nextbit (Spain, EU
+endpoint), AKI.IO (Berlin), Infomaniak (Switzerland), Eden AI and
+Cortecs (routers), GreenPT, evroc, and Infercom (compute owners
+behind router routes). The same comparison keeps Gcore and Koyeb out
+of pay-per-token scope (dedicated GPU only).
 Request the DPA, subprocessor list, and data center list, and test the
 endpoint in Pi first.
 
 ## See also
 
 - [Provider Extensions](provider-extensions.md): Pi extensions for
-  OpenCode Zen and Go, Nebius Token Factory, EUrouter, and the
-  extension gap for other EU providers
+  OpenCode Zen and Go, Nebius Token Factory, EUrouter ([eurouter-ai]),
+  and the extension gap for other EU providers
 - [How to Evaluate a Pi Extension](../references/evaluation.md): the
   live-signal recipes this page omits by design
 - [EU LLM provider directory](https://inference.eu/ai-providers/):

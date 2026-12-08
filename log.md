@@ -2,6 +2,26 @@
 
 Append-only. Newest at top.
 
+## [2026-12-08] fix | EU providers page audit plus Aurora and LowRouter
+
+Audit of `ecosystem/eu-inference-providers.md` before push: link check
+clean, all cited source ids registered. Gap check added two verified
+rows. **Aurora** (Aurora Infrastructure EU sp. z o.o., Poland, no
+non-EU parent; infra Albi and Champs-sur-Marne FR plus Cracow PL;
+never stored, logged, or trained; OpenAI-compatible with a dedicated
+Pi guide; USD per-1M prices from September 2026) ranked 2 privacy, 5
+hosting, with setup notes and a recommendation row. **LowRouter**
+(Carbonifer SAS, Nantes; EU-sovereign default routing; pass-through
+EUR pricing plus top-up fee; Pi package `@lowrouter/pi-provider`)
+with setup notes and a recommendation row. Unranked candidates named
+and marked (Berget AI, Regolo.ai, Nextbit, AKI.IO, Infomaniak,
+Eden AI, Cortecs, GreenPT, evroc, Infercom; Gcore and Koyeb out of
+pay-per-token scope). Hygiene: dropped uncited `pi-providers-docs`
+from frontmatter, cited `[eurouter-ai]` inline. Fixed the stale
+"no Pi-specific EU extensions" claim in `provider-extensions.md`
+(TL;DR and gap section) for the LowRouter package. Registered 8
+sources. Source graph and link checks pass.
+
 ## [2026-12-08] feat | EU inference providers page
 
 **New page: `ecosystem/eu-inference-providers.md`** — two-axis ranking

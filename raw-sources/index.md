@@ -519,3 +519,11 @@ copied into a dated bucket file.
 | opencode-go-models-dev | catalog | https://models.opencode.ai/providers/opencode-go/ | opencode, catalog, models |
 | pi-models-configuration | docs | https://github.com/earendil-works/pi-mono/blob/main/packages/coding-agent/docs/models-configuration.md | pi, models, config |
 | inference-eu-provider-directory | article | https://inference.eu/ai-providers/ | provider, eu, comparison |
+| aurora-inference-docs | docs | https://docs.aur.lu/docs/inference | provider, eu, openai-compatible, docs |
+| aurora-site | docs | https://aurorainfra.ai/ | provider, eu, residency, privacy |
+| aurora-pricing | docs | https://aurorainfra.ai/pricing | provider, eu, pricing |
+| aurora-legal | docs | https://aurorainfra.ai/legal | provider, eu, jurisdiction, data-act |
+| aurora-pi-guide | docs | https://docs.aur.lu/docs/inference/integrations/pi | provider, eu, pi, setup |
+| lowrouter-site | docs | https://lowrouter.ai | provider, eu, france, router, sovereignty |
+| lowrouter-pi-package | catalog | https://pi.dev/packages/@lowrouter/pi-provider | extension, provider, eu, router |
+| frontiere-eu-providers | article | https://getfrontiereai.eu/blog/european-inference-providers | provider, eu, comparison |
