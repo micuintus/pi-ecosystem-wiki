@@ -2,6 +2,19 @@
 
 Append-only. Newest at top.
 
+## [2026-12-08] restructure | EU providers: AKI.IO first, Kontinent and inference.eu to routers
+
+`ecosystem/eu-inference-providers.md`: AKI.IO ranks first in both native
+rankings and leads the recommendation table. Kontinent (gateway over 14
+providers) and inference.eu (vendor plus open-weight models behind one
+key) move to group B; Kontinent ranks first there, inference.eu last.
+Nebius ranks last in both native rankings. Rankings shrink to one clause
+per provider; facts move into one detail block per provider (operator,
+data centers, privacy, models, Pi setup), prices and plan fees into the
+price section. Setup notes and the gaps section fold into the details.
+Powerspring gains its API location (Germany) from its homepage. No
+sources added or removed.
+
 ## [2026-12-08] feat | EU providers: Kontinent promoted, AKI.IO ranked native
 
 `ecosystem/eu-inference-providers.md`: **Kontinent** promoted on its own
