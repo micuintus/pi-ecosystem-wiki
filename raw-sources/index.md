@@ -239,7 +239,7 @@ copied into a dated bucket file.
 | micuintus-llm-wiki | repo | https://github.com/micuintus/llm-wiki | skill, llm-wiki, recommended |
 | github-rest-api | docs | https://docs.github.com/en/rest | docs, methodology |
 | npm-downloads-api | docs | https://github.com/npm/registry/blob/main/docs/download-counts.md | docs, methodology |
-| stackit-ai-model-serving | docs | https://stackit.de/en/product/stackit-ai-model-serving | provider, eu, germany, sovereign |
+| stackit-ai-model-serving | docs | https://stackit.com/en/products/data-ai/stackit-ai-model-serving | provider, eu, germany, sovereign |
 | scaleway-generative-apis | docs | https://www.scaleway.com/en/generative-apis/ | provider, eu, france, sovereign |
 | scaleway-managed-inference | docs | https://www.scaleway.com/en/docs/managed-inference | provider, eu, france, sovereign |
 | eurouter-about | docs | https://www.eurouter.ai/about | provider, eu, netherlands, router |
@@ -527,3 +527,41 @@ copied into a dated bucket file.
 | lowrouter-site | docs | https://lowrouter.ai | provider, eu, france, router, sovereignty |
 | lowrouter-pi-package | catalog | https://pi.dev/packages/@lowrouter/pi-provider | extension, provider, eu, router |
 | frontiere-eu-providers | article | https://getfrontiereai.eu/blog/european-inference-providers | provider, eu, comparison |
+| ionos-model-hub | docs | https://cloud.ionos.com/managed/ai-model-hub | provider, eu, germany, pricing |
+| ionos-data-handling | docs | https://docs.ionos.com/cloud/ai/ai-model-hub/governance-and-compliance/data-handling | provider, eu, germany, privacy |
+| ionos-impressum | docs | https://cloud.ionos.de/impressum | provider, eu, germany, seat |
+| ionos-price-list | docs | https://docs.ionos.com/cloud/support/general-information/price-list/ionos-cloud-eur-en | provider, eu, pricing |
+| ovhcloud-catalog | docs | https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/ | provider, eu, france, models, pricing |
+| ovhcloud-docs-capabilities | docs | https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities | provider, eu, france, privacy |
+| ovhcloud-docs-catalog-api | docs | https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-catalog-api | provider, eu, api, endpoint |
+| ovhcloud-terms | docs | https://www.ovhcloud.com/en/terms-and-conditions/ | provider, eu, france, seat |
+| stackit-ai-docs | docs | https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/basics/introduction/ | provider, eu, germany, api |
+| stackit-imprint | docs | https://stackit.com/en/imprint | provider, eu, germany, seat |
+| t-systems-docs | docs | https://docs.llmhub.t-systems.net/ | provider, eu, germany, sovereign |
+| t-systems-models | docs | https://docs.llmhub.t-systems.net/models/ | provider, eu, germany, models, pricing |
+| mistral-pricing | docs | https://docs.mistral.ai/inference/pricing | provider, eu, france, pricing |
+| mistral-codestral-model | docs | https://docs.mistral.ai/models/codestral-25-08 | provider, eu, france, pricing |
+| scaleway-pricing | docs | https://www.scaleway.com/en/pricing/model-as-a-service/ | provider, eu, france, pricing |
+| munito-pricing | docs | https://docs.munito.ai/pricing | provider, eu, france, pricing |
+| melious-home | docs | https://melious.ai/ | provider, eu, germany, sovereign |
+| melious-pricing | docs | https://melious.ai/pricing | provider, eu, germany, pricing |
+| melious-dpa | docs | https://melious.ai/legal/dpa | provider, eu, germany, dpa |
+| powerspring-home | docs | https://powerspring.eu/ | provider, eu, spain, sovereign |
+| powerspring-about | docs | https://powerspring.eu/about | provider, eu, spain, seat |
+| powerspring-data-protection | docs | https://powerspring.eu/data-protection | provider, eu, spain, privacy |
+| kontinent-gateway | docs | https://kontinent.ai/en/gateway | provider, eu, germany, router |
+| kontinent-about | docs | https://kontinent.ai/en/about | provider, eu, germany, seat |
+| kontinent-trust | docs | https://kontinent.ai/en/trust | provider, eu, germany, privacy |
+| kontinent-pricing | docs | https://app.kontinent.ai/pricing | provider, eu, germany, pricing |
+| inference-eu-home | docs | https://inference.eu/ | provider, eu, privacy, kimi |
+| inference-eu-models | docs | https://inference.eu/models/ | provider, eu, models |
+| inference-eu-api | docs | https://inference.eu/api/ | provider, eu, api, privacy |
+| eurouter-models | docs | https://www.eurouter.ai/models | provider, eu, netherlands, models, pricing |
+| eurouter-pricing | docs | https://www.eurouter.ai/pricing | provider, eu, netherlands, pricing |
+| eurouter-terms | docs | https://www.eurouter.ai/terms | provider, eu, netherlands, residency |
+| eurouter-privacy | docs | https://www.eurouter.ai/privacy | provider, eu, netherlands, privacy |
+| eurouter-dpa | docs | https://www.eurouter.ai/dpa | provider, eu, netherlands, dpa |
+| tensorx-home | docs | https://tensorx.ai/ | provider, eu, ireland, sovereign |
+| tensorx-trust | docs | https://tensorx.ai/trust-security/ | provider, eu, ireland, privacy |
+| llmbase-docs-models | docs | https://llmbase.ai/docs/inference/models/ | provider, eu, germany, api |
+| llmbase-services | docs | https://llmbase.ai/services/inference/ | provider, eu, germany, privacy |

@@ -2,6 +2,45 @@
 
 Append-only. Newest at top.
 
+## [2026-12-08] verify | EU providers page fully cited, Verda dropped, EUrouter added
+
+Verification pass over `ecosystem/eu-inference-providers.md`: every
+shortlist-only row checked against the provider's own docs. IONOS
+(Montabaur seat, German DCs, never logged or persisted, no training,
+no subprocessors, ISO 27001 plus BSI C5, DPA in contract), OVHcloud
+(Roubaix seat, EU hosting, no training, no storage or sharing,
+USD catalog with DeepSeek 1017 at 0.31/1.25), STACKIT (Bad
+Friedrichshall seat, EU01, neither stored nor used for training,
+Llama 3.3 70B at 0.45/0.65), T-Systems (T Cloud Germany, no training,
+DeepSeek 1017 at 0.30/1.20, GLM 5.4 at 1.40/4.40; partner models on
+provider infra), Melious (Saarbruecken DPA seat, EU-only failover,
+DPA zero-retention limited to own servers plus marked Annex 4
+providers), Powerspring (Barcelona, EU-only including backup, no
+content storage, never trains, DPA in terms), Kontinent (Synaptix
+Berlin, 170 plus models, no prompt persistence, per-provider retention
+ranking), inference.eu (EU DCs plus EU failover, no training, one DPA,
+Claude Sonnet 5.5, Opus 5, Haiku 5.5, Gemini 3.8 Flash, 4 Argon; pricing
+via sales), TensorX (Irish company, Dublin plus Helsinki GPUs, volatile
+memory only, never stored, logged, or trained, DPA auto-included),
+Mistral third-party prices (GLM 5.4 and 5.3, Flash, DeepSeek 1017,
+Codestral), Scaleway prices (DeepSeek 1017 at 0.60/1.80, GLM 5.3 at
+0.60/5.50, Qwen3.8 at 0.60/3.30, Small at 0.15/0.35), Munito EU prices
+(Qwen3.8 at 0.20/2.70). **Dropped: Verda.** Training and retention
+terms unverifiable on its own docs (ToS carries no no-training clause,
+retention reads as 96-hour removal; Trust Center not machine-readable).
+Models and prices were verified but the privacy terms were not, so the
+row, price column, and setup mention go. LLMBase kept with an explicit
+flag (no retention statement on its public pages; no-training, DPA, and
+Germany verified). EUrouter added as a full verified row (EUrouter B.V.,
+Amsterdam; EEA-only processing, zero retention default, no training,
+DPA integral, 175 models, OpenAI-compatible base
+`https://www.eurouter.ai/api/v1`, Free/Plus/Pro markup). Kontinent
+Berlin-first ordering kept with the only-confirmed-seat sentence removed.
+Price table fixed (Scaleway GLM input, Mistral Small, dropped absent-model
+cells to n.a., Verda column removed, T-Systems GLM 5.4 naming).
+Registered 39 sources, updated STACKIT product URL. Source graph and
+link checks pass.
+
 ## [2026-12-08] fix | EU providers page audit plus Aurora and LowRouter
 
 Audit of `ecosystem/eu-inference-providers.md` before push: link check
