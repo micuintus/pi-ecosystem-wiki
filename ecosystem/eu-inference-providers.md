@@ -105,9 +105,11 @@ confirm at the provider before committing. Every row below is verified
 against the provider's own docs as of December 2026 and carries inline
 citations. In the price table, `n.a.` means the model is not in the
 provider's published catalog as checked on 2026-12-08. Two gaps are
-flagged inline rather than hidden: inference.eu publishes no seat and
-no per-model prices, and LLMBase publishes no retention statement on
-its public pages.
+flagged inline rather than hidden: inference.eu publishes no seat,
+no imprint, and no per-model prices; without an identifiable operator
+its contractual promises cannot be checked, so treat it as unverified
+regardless of its model breadth. LLMBase publishes no retention
+statement on its public pages.
 
 ## Contents
 
@@ -194,10 +196,13 @@ Ordered by strength of the documented retention and training promise.
    prompts. Exception is the error case (HTTP 500, kept briefly for
    debugging).
 6. **inference.eu** ([inference-eu-home], [inference-eu-models],
-   [inference-eu-api]). Contractual EU-only processing including
-   failover, never used for training, one DPA for every model, euro
-   billing, OpenAI plus Anthropic formats. SOC 2 Type II is in
-   observation and ISO 27001 in progress, as stated on its homepage.
+   [inference-eu-api]). WARNING: no seat, imprint, or operator is
+   published anywhere on its site; contractual promises (EU-only
+   processing including failover, never used for training, one DPA,
+   euro billing, OpenAI plus Anthropic formats) are unverifiable
+   without an identifiable counterparty. Do not sign based on this
+   row alone. SOC 2 Type II is in observation and ISO 27001 in
+   progress, as stated on its homepage.
 7. **Kontinent** ([kontinent-trust], [kontinent-docs-models],
    [kontinent-ranking]). The gateway persists no prompts or responses,
    only billing metadata (timestamp, model, tokens, cost, latency).
