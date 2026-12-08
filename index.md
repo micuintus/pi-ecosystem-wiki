@@ -1,7 +1,7 @@
 ---
 title: Index
 type: reference
-updated: 2026-10-13
+updated: 2026-12-08
 sources: []
 ---
 
@@ -70,6 +70,7 @@ them.
 ### 🔌 Providers and model access
 
 - [Provider Extensions](ecosystem/provider-extensions.md) — OpenCode Zen/Go, Nebius Token Factory, and EU/privacy-forward open-weight model providers
+- [EU Inference Providers](ecosystem/eu-inference-providers.md): ranked EU-hosted LLM APIs with privacy promises, coding-model prices, and Pi setup notes
 - [Model Routing, Fallback and Usage-Limit Recovery Extensions](ecosystem/model-routing-extensions.md)
 - [Checkpoint, Rewind and Session-Branch Extensions](ecosystem/checkpoint-extensions.md): what Pi core restores, what Claude Code restores, and the file-checkpoint gap
 - [Code Health Extensions](ecosystem/code-health-extensions.md)

@@ -2,6 +2,24 @@
 
 Append-only. Newest at top.
 
+## [2026-12-08] feat | EU inference providers page
+
+**New page: `ecosystem/eu-inference-providers.md`** — two-axis ranking
+(privacy/ZDR first, EU hosting second, Berlin first) for LLM API
+providers reachable from Pi, with per-1M-token coding-model prices
+(dated 2026-12-08), `models.json` setup notes (`baseUrl` plus model
+string, OpenAI and Anthropic API values), and a Mistral Large 4
+thinking-params note. Verified against provider docs where cheap:
+Munito EU host plus ZDR default plus DPA-in-ToS, Mistral Large 4
+`reasoning_effort` low/medium/high with `none` rejected plus same API
+on the EU regional endpoint, Radius OpenRouter routing with per-model
+ZDR filtering and no EU residency claim, OpenCode Go 48-model US-only
+catalog. All other provider rows are labeled shortlist only.
+- Linked from `ecosystem/provider-extensions.md` (EU gap section) and
+  `index.md` (Providers and model access).
+- Registered 9 sources. Source graph and link checks pass.
+- Updated: `raw-sources/index.md`.
+
 ## [2026-06-17] ingest | Two newer OpenCode discovery extensions vs the surveyed pick
 
 **`ecosystem/provider-extensions.md`** — added `cfal/pi-models-dev` and

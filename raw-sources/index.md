@@ -1,7 +1,7 @@
 ---
 title: Raw sources
 type: reference
-updated: 2026-10-13
+updated: 2026-12-08
 sources: []
 ---
 
@@ -510,3 +510,12 @@ copied into a dated bucket file.
 | micuintus-aid-evolve | repo | https://github.com/micuintus/aid-evolve | extension, evolve, author-own |
 | micuintus-enforced-todo | repo | https://github.com/micuintus/enforced-todo | extension, todo, loop, author-own |
 | micuintus-ingest-web-chat | repo | https://github.com/micuintus/ingest-web-chat | skill, chat-ingestion, author-own |
+| mistral-reasoning-docs | docs | https://docs.mistral.ai/inference/conversations/reasoning | provider, eu, france, reasoning |
+| mistral-regional-inference | docs | https://docs.mistral.ai/inference/regional-inference | provider, eu, france, residency |
+| munito-regions | docs | https://docs.munito.ai/regions | provider, eu, france, residency |
+| munito-data-privacy | docs | https://docs.munito.ai/data-privacy | provider, eu, france, privacy |
+| munito-gdpr-residency | docs | https://docs.munito.ai/gdpr-data-residency | provider, eu, france, gdpr |
+| radius-model-catalog | docs | https://radius.earendil.com/docs/model-catalog | provider, gateway, privacy |
+| opencode-go-models-dev | catalog | https://models.opencode.ai/providers/opencode-go/ | opencode, catalog, models |
+| pi-models-configuration | docs | https://github.com/earendil-works/pi-mono/blob/main/packages/coding-agent/docs/models-configuration.md | pi, models, config |
+| inference-eu-provider-directory | article | https://inference.eu/ai-providers/ | provider, eu, comparison |

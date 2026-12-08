@@ -1,10 +1,18 @@
 ---
 title: Pi Provider Extensions
 type: ecosystem
-updated: 2026-10-14
+updated: 2026-12-08
 sources:
   - pi-models-docs
   - pi-coding-agent-changelog
+  - pi-models-configuration
+  - mistral-reasoning-docs
+  - mistral-regional-inference
+  - munito-regions
+  - munito-data-privacy
+  - radius-model-catalog
+  - opencode-go-models-dev
+  - inference-eu-provider-directory
   - awtotty-pi-opencode
   - lnilluv-pi-opencode-go-rotation
   - mosquito-tokenfactory-pi
@@ -569,6 +577,10 @@ Adds a `generate_image` tool backed by:
 Install: `pi install npm:@benvargas/pi-antigravity-image-gen`
 
 ## EU / privacy-forward providers — the gap
+
+For a ranked comparison with privacy promises, hosting locations,
+prices, and Pi `models.json` setup notes, see
+[EU Inference Providers](eu-inference-providers.md).
 
 **No Pi-specific extensions exist for EU providers.** STACKIT, Scaleway,
 EUrouter, LLMbase, Tensorix, Juice Factory, Infomaniak, AKI.IO, Langdock
