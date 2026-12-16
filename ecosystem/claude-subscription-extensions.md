@@ -1,7 +1,7 @@
 ---
 title: Pi Claude Pro/Max Subscription Extensions
 type: ecosystem
-updated: 2026-10-13
+updated: 2026-12-16
 sources:
   - pi-mono
   - pi-providers-docs
@@ -46,6 +46,8 @@ sources:
   - pi-anthropic-image-cap
   - pi-anthropic-vertex
   - pi-models-docs
+  - pi-subscriptions-docs
+  - pi-subs-usage
 tags: [extension, claude, anthropic, subscription, oauth, provider]
 entries:
   - id: pi-claude-code-use
@@ -438,6 +440,17 @@ took 10,532 tokens through `pi-anthropic-auth` and 5,922 through the
 bridge ([pi-claude-bridge-issue-140]). The two use different provider names
 (`claude-bridge` versus `anthropic`), so both can stay installed while
 you compare.
+
+## ChatGPT plan in Pi
+
+Pi's ChatGPT-plan path is built into core rather than patched by an
+extension: `/login openai` signs in with ChatGPT for OpenAI API
+models, and `/login openai-codex` signs in through the Codex service
+for Codex models and the plan's Codex limits ([pi-subscriptions-docs]).
+See [Pi ChatGPT Plan and Codex Subscription Extensions](codex-extensions.md)
+for the two OAuth flows, the howaboua Codex packages, GPT-6.3 Astra
+audio, Codex V2 compaction, the native audio gap, and the
+`pi-subs-usage` quota footer ([pi-subs-usage]).
 
 ## See also
 

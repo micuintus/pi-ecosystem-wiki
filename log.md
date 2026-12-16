@@ -1449,3 +1449,7 @@ Nebius row rewritten from its legal quick guide, Token Factory terms and article
 ## [2026-12-16] install | pi-subs-usage
 
 Subscription quota and credit usage in Pi's status bar, incl. Codex 5h/7d windows via ChatGPT OAuth. Installed as npm:pi-subs-usage. Registered source, linked from index cost-tracking row.
+
+## [2026-12-16] feat | ChatGPT plan and Codex subscription extensions survey
+
+New `ecosystem/codex-extensions.md`: Pi's `/login openai` (Sign in with ChatGPT token sharing) and `/login openai-codex` (Codex OAuth client) paths, OpenAI Codex plan limits, the howaboua conversion and provider packages (together for GPT-6.3 Astra `read_audio` with WAV/MP3/M4A/WebM/Ogg and size caps), Codex V2 compaction, the `pi-subs-usage` quota footer, the Terms note on the two OAuth clients, and Pi core's missing audio content type (issue #3200). Extended `ecosystem/claude-subscription-extensions.md` with a ChatGPT plan section; registered 13 sources; linked the new page from `index.md`.

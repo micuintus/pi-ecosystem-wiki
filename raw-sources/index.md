@@ -519,6 +519,19 @@ copied into a dated bucket file.
 | micuintus-ingest-web-chat | repo | https://github.com/micuintus/ingest-web-chat | skill, chat-ingestion, author-own |
 | mistral-reasoning-docs | docs | https://docs.mistral.ai/inference/conversations/reasoning | provider, eu, france, reasoning |
 | pi-subs-usage | repo | https://pi.dev/packages/pi-subs-usage | extension, usage, subscription, codex |
+| pi-subscriptions-docs | docs | https://docs.pi.dev/latest/subscriptions | pi, subscription, login, chatgpt, codex |
+| howaboua-codex-conversion | docs | https://pi.dev/packages/@howaboua/pi-codex-conversion | extension, codex, tools, audio |
+| howaboua-codex-provider | docs | https://pi.dev/packages/@howaboua/pi-codex-provider | extension, codex, transport, compaction, audio |
+| howaboua-pr-654 | issue | https://github.com/IgorWarzocha/howaboua-agent-stuff/pull/654 | extension, codex, audio, compaction |
+| openai-codex-plan | docs | https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan | openai, codex, chatgpt, subscription |
+| openai-siwc-token-sharing | docs | https://developers.openai.com/siwc/token-sharing-open-source | openai, chatgpt, oauth, terms |
+| openai-siwc-sign-in | docs | https://developers.openai.com/siwc/token-sharing-open-source/sign-in | openai, chatgpt, oauth, sign-in |
+| openai-siwc-preview | docs | https://developers.openai.com/siwc/token-sharing-open-source/preview-limitations | openai, chatgpt, oauth, limits |
+| pi-read-tool-ts | repo | https://github.com/earendil-works/pi/blob/382fa5cbf86171135e03b0eba100d1f40b7681ed/packages/coding-agent/src/core/tools/read.ts | pi, tools, read, images, source |
+| pi-ai-types-ts | repo | https://github.com/earendil-works/pi/blob/382fa5cbf86171135e03b0eba100d1f40b7681ed/packages/ai/src/types.ts | pi, content, messages, source |
+| pi-openai-chatgpt-oauth-ts | repo | https://github.com/earendil-works/pi/blob/382fa5cbf86171135e03b0eba100d1f40b7681ed/packages/ai/src/auth/oauth/openai-chatgpt.ts | pi, openai, chatgpt, oauth, source |
+| pi-openai-codex-oauth-ts | repo | https://github.com/earendil-works/pi/blob/382fa5cbf86171135e03b0eba100d1f40b7681ed/packages/ai/src/auth/oauth/openai-codex.ts | pi, openai, codex, oauth, source |
+| pi-issue-3200 | issue | https://github.com/earendil-works/pi/issues/3200 | pi, audio, video, rpc |
 | gemini-subscription-comparison | copy | conversations/2026-12-16-gemini-ai-subscription-comparison.md | subscription, chatgpt, claude, openai, audio |
 | mistral-regional-inference | docs | https://docs.mistral.ai/inference/regional-inference | provider, eu, france, residency |
 | munito-regions | docs | https://docs.munito.ai/regions | provider, eu, france, residency |
