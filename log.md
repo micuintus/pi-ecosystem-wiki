@@ -1439,3 +1439,9 @@ Registered five sources, linked from `index.md` under Integrations.
 ## [2026-12-08] verify | Nebius retention and seat
 
 Nebius row rewritten from its legal quick guide, Token Factory terms and articles of association: zero retention is an org-level switch, off by default; speculative-decoding data stored in Finland; draft-model training allowed until opt-out. Unsourced LLMBase price removed.
+
+## [2026-12-16] ingest | web-chat: AI Subscription Comparison
+
+- Source: https://gemini.google.com/app/d5020efcfbe3fb3b
+- File: raw-sources/conversations/2026-12-16-gemini-ai-subscription-comparison.md
+- Turns: Claude-vs-ChatGPT subscription comparison for neural synth work, GPT-6.3-Astra for audio models, Pi routing config offer.

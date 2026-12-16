@@ -518,6 +518,7 @@ copied into a dated bucket file.
 | micuintus-enforced-todo | repo | https://github.com/micuintus/enforced-todo | extension, todo, loop, author-own |
 | micuintus-ingest-web-chat | repo | https://github.com/micuintus/ingest-web-chat | skill, chat-ingestion, author-own |
 | mistral-reasoning-docs | docs | https://docs.mistral.ai/inference/conversations/reasoning | provider, eu, france, reasoning |
+| gemini-subscription-comparison | copy | conversations/2026-12-16-gemini-ai-subscription-comparison.md | subscription, chatgpt, claude, openai, audio |
 | mistral-regional-inference | docs | https://docs.mistral.ai/inference/regional-inference | provider, eu, france, residency |
 | munito-regions | docs | https://docs.munito.ai/regions | provider, eu, france, residency |
 | munito-data-privacy | docs | https://docs.munito.ai/data-privacy | provider, eu, france, privacy |
