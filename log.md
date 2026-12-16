@@ -1445,3 +1445,7 @@ Nebius row rewritten from its legal quick guide, Token Factory terms and article
 - Source: https://gemini.google.com/app/d5020efcfbe3fb3b
 - File: raw-sources/conversations/2026-12-16-gemini-ai-subscription-comparison.md
 - Turns: Claude-vs-ChatGPT subscription comparison for neural synth work, GPT-6.3-Astra for audio models, Pi routing config offer.
+
+## [2026-12-16] install | pi-subs-usage
+
+Subscription quota and credit usage in Pi's status bar, incl. Codex 5h/7d windows via ChatGPT OAuth. Installed as npm:pi-subs-usage. Registered source, linked from index cost-tracking row.
