@@ -1,7 +1,7 @@
 ---
 title: Pi Loop and Ralph Extensions
 type: ecosystem
-updated: 2026-10-14
+updated: 2026-12-17
 sources:
   - pi-autoresearch
   - micuintus-aid-evolve
@@ -20,6 +20,7 @@ sources:
   - akijain-hermes-loop
   - latent-variable-pi-auto-continue
   - ghuntley-ralph
+  - orbi-best-pi-extensions
 tags: [extension, loop, ralph, autoresearch]
 entries:
   - id: micuintus-aid-evolve
@@ -342,4 +343,5 @@ with optional LLM-tool breakout. The hook surface
 
 - [How to Evaluate a Pi Extension](../references/evaluation.md) — vital signs, maintenance signals, and code-quality recipes
 - [Ghuntley — Ralph Wiggum as a software engineer](https://ghuntley.com/ralph/) — the article that popularized the pattern
+- [Orbi — Best Pi extensions for unattended runs: 20 tested](https://orbi.build/blog/best-pi-extensions/?ref=dir-pi-ecosystem-wiki) — hands-on results from testing 20 extensions in unattended Pi runs
 - [Karpathy — autoresearch idea](https://x.com/karpathy/status/1827143768459637044) — origin of the autoresearch shape
