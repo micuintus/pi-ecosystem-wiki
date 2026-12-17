@@ -2,6 +2,15 @@
 
 Append-only. Newest at top.
 
+## [2026-12-17] feat | loop-extensions: cite Orbi tested-extensions article
+
+`ecosystem/loop-extensions.md`: new See-also link to **Best Pi extensions
+for unattended runs: 20 tested** (orbi.build blog), registered as source
+`orbi-best-pi-extensions` (kind: article) in `raw-sources/index.md`.
+No entries, rankings, or recommendations changed. Disclosure: submitted
+by the article's author, who runs Orbi (an AGPL-3.0 issue-to-release
+agent built on Pi).
+
 ## [2026-12-08] restructure | EU providers: AKI.IO first, Kontinent and inference.eu to routers
 
 `ecosystem/eu-inference-providers.md`: AKI.IO ranks first in both native
