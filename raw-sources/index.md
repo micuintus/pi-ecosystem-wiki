@@ -1,7 +1,7 @@
 ---
 title: Raw sources
 type: reference
-updated: 2026-12-08
+updated: 2026-12-17
 sources: []
 ---
 
@@ -591,3 +591,4 @@ copied into a dated bucket file.
 | tensorx-trust | docs | https://tensorx.ai/trust-security/ | provider, eu, ireland, privacy |
 | llmbase-docs-models | docs | https://llmbase.ai/docs/inference/models/ | provider, eu, germany, api |
 | llmbase-services | docs | https://llmbase.ai/services/inference/ | provider, eu, germany, privacy |
+| orbi-best-pi-extensions | article | https://orbi.build/blog/best-pi-extensions/?ref=dir-pi-ecosystem-wiki | extension, loop, unattended, testing |
